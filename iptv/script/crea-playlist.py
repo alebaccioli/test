@@ -15,11 +15,12 @@ with open("iptv/fonti/televisione.csv", "r") as fileCSV:
 
     for row in data:
         output += "#EXTINF:-1 "
-        output += "tvg-name=\"" + row["Name"] + "\" "
+        output += "tvg-chno=\"" + row["LCN-T"] + "\" "
+        output += "tvg-name=\"" + row["Canale"] + "\" "
         output += "tvg-logo=\"" + row["Logo"] + "\" "
-        output += "group-title=\"" + row["Group"] + "\" "
-        output += "tvg-id=\"" + row["ID"] + "\","
-        output += row["Name"] + "\n"
+        output += "group-title=\"" + row["Genere"] + "\" "
+        output += "tvg-id=\"" + row["EPG-ID"] + "\","
+        output += row["Canale"] + "\n"
         output += row["URL"] + "\n\n"
 
 with open("iptv/playlist/televisione.m3u8", "w") as fileM3U:

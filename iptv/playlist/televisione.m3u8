@@ -4,7 +4,7 @@
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
 
 #EXTINF:-1 tvg-chno="2" tvg-name="Rai 2" tvg-logo="https://i.imgur.com/zA0PTcs.png" group-title="" tvg-id="Rai2.it",Rai 2
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=rainet/4.0.5
+http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv
 
 #EXTINF:-1 tvg-chno="3" tvg-name="Rai 3" tvg-logo="https://i.imgur.com/9kuQCIi.png" group-title="" tvg-id="Rai3.it",Rai 3
 https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8
